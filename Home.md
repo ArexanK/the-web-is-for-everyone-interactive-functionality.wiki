@@ -1,6 +1,8 @@
 Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
 
-* 📝 [Debriefing]
+Hier vindt je hoe het proces is verlopen ⬇️
+
+
 * 🔎 [Analyseren]
 * 🛠 [Bouwen]
 * 🎨 [Ontwerpfase]
