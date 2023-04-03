@@ -72,3 +72,6 @@ export async function postJson(url) {
 
 
 # Modal formulier
+
+
+# Feature detection
