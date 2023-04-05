@@ -68,13 +68,57 @@ export async function postJson(url) {
 
 
 
-# Detail page
+Form zoekbalk in ejs
+```js
+  <div class="">
+      <form action="" method="get" class="search-bar">
+        <input
+          id="site-search"
+          type="text"
+          placeholder="zoek..."
+          name="search"
+        />
+       
+      </form>
+```
 
+regelt functionaliteit van zoekbalk
+```js
+const searchBar = document.querySelector("#site-search");
+
+searchBar.addEventListener("keyup", search);
+itemResults = document.querySelectorAll("article");
+
+function search() {
+    const searchValue = this.value.toLowerCase();
+
+    if (this.value === "") {
+        itemResults.forEach((itemResult) => {
+            itemResult.hidden = false;
+        });
+
+    } else {
+        itemResults.forEach((itemResult) => {
+            itemResult.hidden = !itemResult.textContent
+                .toLowerCase()
+                .includes(searchValue);
+        });
+    }
+}
+```
+
+
+
+
+
+
+
+# Detail page
+moet ik nog maken
 
 # Modal formulier
-
+moet ik nog maken
 
 # Feature detection
+ moet ik nog doen
 
-
-# Dotenv
