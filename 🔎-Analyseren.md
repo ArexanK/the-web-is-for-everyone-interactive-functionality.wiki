@@ -7,6 +7,6 @@ Voor deze leertaak hebben we een opdracht gedaan voor analysefase. De opdracht w
 
 
 # Analysefase 2
-
+Om beter de get en post methode te begrijpen heb ik het uitgetekend, zo kan ik route volgen. Ik heb sketches gemaakt 
 ![8A26F260-4E31-46A2-AFD5-230E58B8C232](https://user-images.githubusercontent.com/94745953/229281169-22c2cc6f-3d77-4151-bcd3-dee43940de61.jpeg)
 ![7A37D9DE-70A1-4493-B0CF-0C18A4CA1A7A](https://user-images.githubusercontent.com/94745953/229281176-b04f0660-aca9-4f25-aac7-c5d016e9140d.jpeg)
