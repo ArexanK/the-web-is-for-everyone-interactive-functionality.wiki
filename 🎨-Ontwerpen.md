@@ -13,3 +13,5 @@
 ![D8F6EB8C-0065-4983-8101-589AC302A25F](https://user-images.githubusercontent.com/94745953/228326710-d78438fa-1a39-486a-8110-b8b7f884b3a4.jpeg)
 
 ## 3 Sitemap & Control flow
+
+![785E3089-699F-4A05-8742-59744F9626E4](https://user-images.githubusercontent.com/94745953/230056233-121bc3a5-32f9-4d31-b7bc-e9d28cab4e31.jpeg)
