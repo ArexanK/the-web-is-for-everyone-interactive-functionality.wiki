@@ -1,6 +1,11 @@
+
+Ik heb eerst alle mapjes van het project "server-side-rendering" gekopieerd naar het nieuw project "the web is for everyone". Hier ging het fout omdat ik per ongeluk node modules mee had gekopieerd, hierdoor kreeg ik veel errors. De bedoeling was om alleen views, public en index.js te kopiëren. IK heb voor dit project opnieuw een NPM geinstalleerd en daarvan de stappenplan gevolgd. Vervolgens ben ik begonnen met progressive enhancement en ben ik gestart met core HTML en node. Ik vond het belangrijk om eerst content te verzamelen uit API en basis te hebben, op het eind ben ik mijn website gaan stylen met CSS.  
+
+
+
 # GET fetchJson
 
-// Cursussen Api 
+Route Cursussen Api 
 
 
 ```js
@@ -33,7 +38,7 @@ async function fetchJson(url) {
 ```
 # Post PostJson
 
-// Reserveren formulier
+Route Reserveren API
 
 ```js
 
