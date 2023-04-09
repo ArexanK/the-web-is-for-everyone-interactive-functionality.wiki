@@ -2,6 +2,8 @@
 
 # Sprint review/ retrospect donderdag 06-04 met opdrachtgever Oba
 
+
+## Feedback van opdrachtgever
 - Oba heeft een nieuwe Font ( Amsterdam Sans) maak hier gebruik van. 
 - Oba id onder water koppelen aan boek, activiteit of cursus + username (omdat leden al in een inlog omgeving zitten)
 - Voorkeur voor een rustige design
