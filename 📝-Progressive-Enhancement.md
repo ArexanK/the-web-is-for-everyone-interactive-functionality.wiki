@@ -8,3 +8,9 @@ Om een website te maken die voor iedereen werkt, doe je het volgende:
 * Voeg vervolgens extra functionaliteit toe voor gebruikers met moderne browsers en apparaten, zoals animaties, interactieve functies en media-query's.
 * Gebruik feature detection om te controleren of bepaalde functionaliteit beschikbaar is in de browser van de gebruiker voordat je het toevoegt. Als de functionaliteit niet beschikbaar is, val dan terug op een alternatieve oplossing.
 * Zorg ervoor dat je code schaalbaar is, zodat het gemakkelijk kan worden aangepast en uitgebreid als nieuwe technologieën beschikbaar komen.
+
+![progressive-enhancement jpg pagespeed ce dEyjdHnt-8](https://user-images.githubusercontent.com/94745953/230771143-7fc6ddde-2d1e-4f8c-bd70-9c2cb32f5d4b.jpeg)
+
+
+
+
